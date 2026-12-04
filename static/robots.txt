@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://blog.alphathree.tech/sitemap.xml
+
+Sitemap: https://blog.eulaiq.com/sitemap.xml

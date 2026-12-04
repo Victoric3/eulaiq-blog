@@ -56,6 +56,7 @@
 
     /* Typography */
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    --font-display: 'Fraunces', 'Georgia', 'Times New Roman', serif;
     --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
     /* Radii */
@@ -1766,13 +1767,9 @@ mark {
     filter: brightness(1.1);
 }
 
-/* Specific overrides for the new blog post */
+/* Specific overrides: post headings follow the brand design system */
 .post-content h3 {
-    color: var(--accent-blue);
-}
-
-.dark .post-content h3 {
-    color: #60a5fa;
+    color: var(--text);
 }
 
 /* Animation: Fade In Up */
@@ -1789,4 +1786,330 @@ mark {
 
 .post-container {
     animation: fadeInUp 0.5s var(--ease-out) both;
+}
+
+/* ============================================
+   DESIGN v2 — EDITORIAL UPGRADES
+   ============================================ */
+
+/* --- Display (serif) typography for editorial feel --- */
+.post-title,
+.blog-hero h1,
+.search-result-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.post-content h2,
+.post-content h3 {
+    font-family: var(--font-display);
+}
+
+.post-content h2 {
+    font-size: 1.625rem;
+    font-weight: 700;
+    margin: 3rem 0 1rem;
+}
+
+.post-content h3 {
+    font-size: 1.3125rem;
+    color: var(--text);
+}
+
+/* --- Hero polish --- */
+.blog-hero {
+    position: relative;
+}
+
+.blog-hero::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 720px;
+    height: 420px;
+    background: radial-gradient(ellipse at center, var(--accent-muted), transparent 70%);
+    pointer-events: none;
+}
+
+.blog-hero-badge {
+    position: relative;
+    border: 1px solid rgba(177, 137, 88, 0.25);
+}
+
+.blog-hero h1 {
+    position: relative;
+    font-size: clamp(2.125rem, 5.5vw, 3.375rem);
+    font-weight: 800;
+    line-height: 1.12;
+    margin-bottom: 1.25rem;
+}
+
+.blog-hero p {
+    position: relative;
+    font-size: 1.0625rem;
+    color: var(--text-secondary);
+}
+
+/* --- Featured badge on latest card --- */
+.featured-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.3rem 0.875rem;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    color: var(--gray-900);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-md);
+    z-index: 1;
+}
+
+.featured-badge i {
+    color: var(--accent);
+}
+
+/* --- Tag chips on cards --- */
+.card-tags {
+    display: flex;
+    gap: 0.375rem;
+    flex-wrap: wrap;
+}
+
+.tag-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0.625rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    background: var(--accent-muted);
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+}
+
+/* --- Post hero image --- */
+.post-hero-image {
+    margin-bottom: var(--space-xl);
+}
+
+.post-hero-image img {
+    width: 100%;
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+}
+
+/* --- Post header tags --- */
+.post-header-tags {
+    display: flex;
+    gap: 0.375rem;
+    margin-bottom: 0.875rem;
+}
+
+/* --- Table of contents box --- */
+.toc-box {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-xl);
+}
+
+.toc-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+}
+
+.toc-heading i {
+    color: var(--accent);
+}
+
+.toc-box #TableOfContents ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.toc-box #TableOfContents ul ul {
+    padding-left: 1.25rem;
+    margin-top: 0.375rem;
+}
+
+.toc-box #TableOfContents li {
+    margin-bottom: 0.375rem;
+    line-height: 1.5;
+}
+
+.toc-box #TableOfContents a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color var(--duration-fast) ease;
+}
+
+.toc-box #TableOfContents a:hover {
+    color: var(--accent);
+}
+
+/* --- Post CTA banner --- */
+.post-cta {
+    margin-top: var(--space-2xl);
+}
+
+.post-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+    background:
+        radial-gradient(ellipse 90% 140% at 100% 0%, rgba(217, 119, 6, 0.16), transparent 60%),
+        radial-gradient(ellipse 90% 140% at 0% 100%, rgba(177, 137, 88, 0.14), transparent 60%),
+        var(--gray-950);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl) var(--space-2xl);
+}
+
+.post-cta-text h3 {
+    font-family: var(--font-display);
+    color: #FFFFFF;
+    font-size: 1.375rem;
+    font-weight: 700;
+    margin-bottom: 0.375rem;
+    letter-spacing: -0.01em;
+}
+
+.post-cta-text p {
+    color: var(--gray-400);
+    font-size: 0.9375rem;
+    margin: 0;
+    max-width: 480px;
+}
+
+.post-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.75rem;
+    background: var(--brand-gradient);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    border-radius: var(--radius-full);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.post-cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(177, 137, 88, 0.4);
+}
+
+@media (max-width: 640px) {
+    .post-cta-inner {
+        padding: var(--space-lg);
+    }
+}
+
+/* --- Share buttons --- */
+.share-buttons {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+    flex-wrap: wrap;
+}
+
+.share-label {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+    margin-right: 0.375rem;
+}
+
+.share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    background: transparent;
+    text-decoration: none;
+    font-size: 0.9375rem;
+    cursor: pointer;
+    transition: all var(--duration-fast) ease;
+}
+
+.share-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent-muted);
+    transform: translateY(-2px);
+}
+
+.share-btn.copied {
+    color: #16A34A;
+    border-color: #16A34A;
+}
+
+/* --- Reading progress bar --- */
+.reading-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 1200;
+    pointer-events: none;
+}
+
+.reading-progress-fill {
+    height: 100%;
+    width: 0;
+    background: var(--brand-gradient);
+    border-radius: 0 2px 2px 0;
+    transition: width 80ms linear;
+}
+
+/* --- Refinements --- */
+.post-content > p:first-of-type {
+    font-size: 1.125rem;
+    color: var(--text);
+    line-height: 1.75;
+}
+
+.post-content blockquote {
+    font-size: 1.0625rem;
+}
+
+.post-content strong {
+    color: var(--text);
+    font-weight: 650;
+}
+
+.blog-card .content {
+    gap: 0.5rem;
 }

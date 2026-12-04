@@ -2,6 +2,13 @@
 <article class="post-single">
     <div class="post-container">
         <header class="post-header">
+            {{ with .Params.tags }}
+            <div class="post-header-tags">
+                {{ range first 2 . }}
+                <a href="/tags/{{ . | urlize }}" class="post-tag">#{{ . }}</a>
+                {{ end }}
+            </div>
+            {{ end }}
             <h1 class="post-title">{{ .Title }}</h1>
             <div class="post-meta">
                 <span class="post-date">{{ .Date.Format "Jan 2, 2006" }}</span>
@@ -14,8 +21,38 @@
             </div>
         </header>
 
+        {{ with .Params.image }}
+        <div class="post-hero-image">
+            <img src="{{ . }}" alt="{{ $.Title }}" loading="eager" fetchpriority="high">
+        </div>
+        {{ end }}
+
+        {{ if and .IsPage .TableOfContents }}
+        {{ $toc := .TableOfContents }}
+        {{ if gt (len (findRE "<li>" $toc)) 2 }}
+        <aside class="toc-box">
+            <div class="toc-heading">
+                <i class="bi bi-list-ul"></i> On this page
+            </div>
+            {{ $toc }}
+        </aside>
+        {{ end }}
+        {{ end }}
+
         <div class="post-content">
             {{ .Content }}
+        </div>
+
+        <div class="post-cta">
+            <div class="post-cta-inner">
+                <div class="post-cta-text">
+                    <h3>Turn your lectures into animated lessons</h3>
+                    <p>EulaIQ converts your notes, slides and recordings into videos, audio explainers and practice questions — free.</p>
+                </div>
+                <a href="https://studio.eulaiq.com/auth" target="_blank" rel="noopener" class="post-cta-btn">
+                    Start a Free Class <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
         </div>
 
         <footer class="post-footer">
@@ -26,6 +63,21 @@
                 {{ end }}
             </div>
             {{ end }}
+            <div class="share-buttons">
+                <span class="share-label">Share this article</span>
+                <a href="https://twitter.com/intent/tweet?text={{ .Title | urlquery }}&url={{ .Permalink | urlquery }}" target="_blank" rel="noopener" class="share-btn" aria-label="Share on X">
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ .Permalink | urlquery }}" target="_blank" rel="noopener" class="share-btn" aria-label="Share on LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://api.whatsapp.com/send?text={{ .Title | urlquery }}%20{{ .Permalink | urlquery }}" target="_blank" rel="noopener" class="share-btn" aria-label="Share on WhatsApp">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+                <button class="share-btn copy-link-btn" data-copy="{{ .Permalink }}" aria-label="Copy link" title="Copy link">
+                    <i class="bi bi-link-45deg"></i>
+                </button>
+            </div>
         </footer>
     </div>
 

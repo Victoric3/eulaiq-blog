@@ -3,34 +3,42 @@
     <div class="blog-hero-badge">
         <i class="bi bi-journal-richtext"></i> EulaIQ Blog
     </div>
-    <h1>Insights on AI, Animation &amp; Education</h1>
+    <h1>Insights on <span class="gradient-text">AI, Animation</span> &amp; Education</h1>
     <p>Stories, updates, and ideas from the team turning lectures into animated videos.</p>
 </section>
 
 <section class="blog" id="blog">
     <div class="blog-content">
         <div class="blog-grid">
-            {{ range .Paginator.Pages }}
+            {{ range $index, $page := .Paginator.Pages }}
             <article class="blog-card">
                 <div class="image-wrapper">
-                    {{ if .Params.image }}
-                    <img src="{{ .Params.image }}" alt="{{ .Title }}" class="featured-image" loading="lazy">
+                    {{ if $page.Params.image }}
+                    <img src="{{ $page.Params.image }}" alt="{{ $page.Title }}" class="featured-image" loading="lazy">
                     {{ else }}
                     <img src="/assets/background/Eula dipa.jpg" alt="EulaIQ" class="featured-image" loading="lazy">
+                    {{ end }}
+                    {{ if eq $index 0 }}
+                    <span class="featured-badge"><i class="bi bi-stars"></i> Latest</span>
                     {{ end }}
                 </div>
                 <div class="content">
                     <div class="post-meta">
-                        <span class="date">{{ .Date.Format "Jan 2, 2006" }}</span>
-                        {{ if .Params.readingTime }}
+                        <span class="date">{{ $page.Date.Format "Jan 2, 2006" }}</span>
                         <span>&middot;</span>
-                        <span>{{ .Params.readingTime }}</span>
+                        <span>{{ $page.ReadingTime }} min read</span>
+                    </div>
+                    <h3><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>
+                    {{ with $page.Params.tags }}
+                    <div class="card-tags">
+                        {{ range first 2 . }}
+                        <span class="tag-chip">{{ . }}</span>
                         {{ end }}
                     </div>
-                    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-                    {{ $summary := .Summary | plainify }}
+                    {{ end }}
+                    {{ $summary := $page.Summary | plainify }}
                     <p>{{ $summary | truncate 140 }}</p>
-                    <a href="{{ .RelPermalink }}" class="read-more">
+                    <a href="{{ $page.RelPermalink }}" class="read-more">
                         Read more <i class="bi bi-arrow-right"></i>
                     </a>
                 </div>

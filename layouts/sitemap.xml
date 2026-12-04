@@ -1,0 +1,35 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{{ range .Data.Pages }}
+{{- $priority := 0.5 -}}
+{{- if .IsHome -}}{{ $priority = 1.0 -}}
+{{- else if .IsPage -}}{{ $priority = 0.8 -}}
+{{- else if .IsSection -}}{{ $priority = 0.6 -}}
+{{- else -}}{{ $priority = 0.3 -}}
+{{- end -}}
+{{- if in .Permalink "/search/" -}}{{ $priority = 0.3 -}}
+{{- else if in .Permalink "/tags/" -}}{{ $priority = 0.3 -}}
+{{- else if in .Permalink "/categories/" -}}{{ $priority = 0.3 -}}
+{{- end -}}
+{{- $changefreq := "monthly" -}}
+{{- if .IsHome -}}{{ $changefreq = "weekly" -}}
+{{- else if .IsPage -}}{{ $changefreq = "monthly" -}}
+{{- else if .IsSection -}}{{ $changefreq = "weekly" -}}
+{{- end -}}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{ if not .Lastmod.IsZero }}<lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}
+    <changefreq>{{ $changefreq }}</changefreq>
+    <priority>{{ $priority }}</priority>
+{{- $title := .Title -}}
+    {{ with .Params.image }}
+    {{- $img := . | absURL -}}
+    <image:image>
+      <image:loc>{{ $img }}</image:loc>
+      <image:title>{{ $title }}</image:title>
+    </image:image>
+    {{ end }}
+  </url>
+{{ end }}
+</urlset>

@@ -20,11 +20,9 @@ ShowPostNavLinks = true
 ShowBreadCrumbs = false
 ShowCodeCopyButtons = true
 ShowRssButtonInSectionTermList = false
-customCSS = ["css/custom.css"]
-customJS = []
-paginate = 9
 enableSearch = true
 searchPlaceholder = "Search articles..."
+paginate = 9
 
 [params.fuseOpts]
 isCaseSensitive = false
