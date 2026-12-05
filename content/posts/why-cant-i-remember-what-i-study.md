@@ -4,7 +4,7 @@ date: 2026-12-04T19:00:00.000+01:00
 draft: true
 summary: You read it. You understood it. Three days later — gone. It's not your
   memory, it's the forgetting curve. Here's how it works, and how to interrupt it.
-image: /images/uploads/forgetting-curve.jpg
+image: /images/uploads/forgetting-curve-banner.jpg
 tags:
   - AI
   - Education
