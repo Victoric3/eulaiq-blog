@@ -1,7 +1,7 @@
 ---
 title: "Why Can't I Remember What I Study? The Truth About the Forgetting Curve"
-date: 2026-12-04T19:00:00.000+01:00
-draft: true
+date: 2026-12-05T19:00:00.000+01:00
+draft: false
 summary: You read it. You understood it. Three days later — gone. It's not your
   memory, it's the forgetting curve. Here's how it works, and how to interrupt it.
 image: /images/uploads/forgetting-curve-banner.jpg
