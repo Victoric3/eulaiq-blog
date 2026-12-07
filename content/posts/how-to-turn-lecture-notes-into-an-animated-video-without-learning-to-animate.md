@@ -1,7 +1,7 @@
 ---
 title: "How to Turn Lecture Notes into an Animated Video (Without Learning to Animate)"
 date: 2026-12-07T19:00:00.000+01:00
-draft: true
+draft: false
 summary: Your lecture notes are already a video. They're just stuck in text.
   The honest, full walkthrough of turning them into an animated class with
   EulaIQ, including the parts that still trip people up.

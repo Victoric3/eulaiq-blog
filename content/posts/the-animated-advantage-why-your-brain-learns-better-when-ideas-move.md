@@ -1,7 +1,7 @@
 ---
 title: "The Animated Advantage: Why Your Brain Learns Better When Ideas Move"
 date: 2026-12-07T19:00:00.000+01:00
-draft: true
+draft: false
 summary: In pharmacy school, half of what I had to learn was motion. Drug
   mechanisms, pathways, processes. Here's why animated explanations beat static
   ones for anything that moves, and why we built a machine that draws them.

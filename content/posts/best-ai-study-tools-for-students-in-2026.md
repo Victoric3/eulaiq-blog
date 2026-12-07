@@ -1,7 +1,7 @@
 ---
 title: "Best AI Study Tools for Students in 2026"
 date: 2026-12-07T19:00:00.000+01:00
-draft: true
+draft: false
 summary: Every 'best AI study tools' list is written to sell you something. This
   one is written by people building one of the tools, which is either the best
   reason to trust it or the worst. Here's the honest version.
