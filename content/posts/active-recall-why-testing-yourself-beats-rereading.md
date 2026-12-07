@@ -1,7 +1,7 @@
 ---
 title: "Active Recall: Why Testing Yourself Beats Rereading"
 date: 2026-12-07T19:00:00.000+01:00
-draft: true
+draft: false
 summary: I used to think rereading my notes meant I was studying. Then the exam
   asked me to produce the material from nothing and I realized I had only ever
   recognized it. Here is how testing yourself actually works.
@@ -46,7 +46,7 @@ There's a name for the trap: the fluency illusion. We wrote about it here: [The 
 
 In 2006, two psychologists, Roediger and Karpicke, ran a simple experiment. Students studied a passage. One group read it over and over. The other group read it once, then spent the rest of their time testing themselves on it.
 
-A week later, the self-testers remembered roughly half again as much as the rereaders.
+> A week later, the self-testers remembered roughly half again as much as the rereaders.
 
 The testing group did worse in the moment. It felt harder, and they predicted they'd remember less. They remembered more. The discomfort was the learning.
 
