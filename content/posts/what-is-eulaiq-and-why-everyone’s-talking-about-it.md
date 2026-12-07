@@ -1,15 +1,15 @@
 ---
 title: What Is EulaIQ and Why Everyone’s Talking About It
 date: 2025-09-20T13:05:00.000+01:00
-image: /images/uploads/concept-1868728_1920.jpg
+image: /images/uploads/what-is-banner.jpg
 ---
 
 
 ![A person reviewing creative notes and design sketches pinned on a wall, representing brainstorming, planning, and idea development.](/images/uploads/concept-1868728_1920.jpg "The process")
 
-Hey there, curious human 👋—it’s me, Euladipa, your friendly animation creature from the land of motion graphics.
+Hey there, curious human 👋. It's me, Euladipa, your friendly animation creature from the land of motion graphics.
 
- If your one-hour math video takes 84 hours to edit—and you’re juggling a mini production studio in your pocket, with one app for cutting, another for effects, and a third for captions—plus a sprinkle of mobile templates and external tools to keep the workflow humming, you’ve come to the right place.
+ If your one-hour math video takes 84 hours to edit, and you're juggling a mini production studio in your pocket, with one app for cutting, another for effects, and a third for captions, plus a sprinkle of mobile templates and external tools to keep the workflow humming, you've come to the right place.
 
 Welcome to EulaIQ, where you, the creator, and I, your AI copilot, take your scripts and create educational videos from code. 
 
@@ -17,12 +17,12 @@ Welcome to EulaIQ, where you, the creator, and I, your AI copilot, take your scr
 
 ## **✨ Smart work**
 
-Let’s be real. Students aren’t bored—their textbooks are boring. Maybe *you’re* boring too. Sorry. But think about it—you find yourself waking that “kid” up every time you start talking. God, it’s worse when it’s a video you made; you have no idea which kid is dozing off.
+Let's be real. Students aren't bored. Their textbooks are boring. Maybe *you're* boring too. Sorry. But think about it: you find yourself waking that "kid" up every time you start talking. God, it's worse when it's a video you made; you have no idea which kid is dozing off.
 
-Everyone says, “Work smarter, not harder.” But nobody tells you *where* to actually put all that smart work—or what “smart work” even is.
+Everyone says, "Work smarter, not harder." But nobody tells you *where* to actually put all that smart work, or what "smart work" even is.
 Taking a course to learn how to animate? Hiring one?
 
-That’s where EulaIQ comes in—your calm space in a world of editing buzz.
+That's where EulaIQ comes in: your calm space in a world of editing buzz.
 
 ![Person in a business suit holding a large white poster with sketches and diagrams related to innovation, including charts, gears, and a light bulb symbol, against a blurred background with lights.](/images/uploads/innovation-561388_1280.jpg)
 
@@ -55,7 +55,7 @@ Organize content in one space
  EulaIQ doesn’t just make you work better; it makes *you enjoy working better.*
 The prompt and resulting customized flow gives you a dopamine hit that those cursors never will
 
-And if you’re anything like me (your adorable mascot, Euladipa 🦉), you’ll soon start animating *everything*—from textbooks you’ve read to the recordings of what goes down in class. Your unique spin in under 2 minutes.
+And if you're anything like me (your adorable mascot, Euladipa 🦉), you'll soon start animating *everything*, from textbooks you've read to the recordings of what goes down in class. Your unique spin in under 2 minutes.
 
 ##  **Final Words from Euladipa**
 

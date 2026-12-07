@@ -1,7 +1,7 @@
 ---
 title: Why I Dropped Out of Pharmacy School to Build EulaIQ
 date: 2025-06-08T19:10:00.000Z
-image: /images/uploads/early-prototype-sketch.png
+image: /images/uploads/dropout-banner.jpg
 ---
 People ask me why I dropped out of pharmacy school to build an AI study tool.
 
@@ -16,7 +16,7 @@ But pharmacy school?
 
 That wasn’t the dream.  
 It felt like a *“safe path,”* not a purposeful one.  
-I wasn’t passionate about it—I was just going through the motions.
+I wasn't passionate about it. I was just going through the motions.
 
 Then came the flood of textbooks. 📚  
 Dense, boring, hard to go through.  
@@ -30,20 +30,20 @@ So I tried something different:
 
 That one shift changed everything.
 
-I could listen anywhere—on the go, while walking, while eating—and retain far more.  
+I could listen anywhere, on the go, while walking, while eating, and retain far more.  
 Then I’d solve questions to lock it in.  
 It felt like I was finally learning, not memorizing.
 
 I shared these with my classmates.  
 They loved it.  
-But creating them was a grind—hours of audio editing and question writing.  
+But creating them was a grind, hours of audio editing and question writing.  
 Not scalable.
 
 So I built a tool to automate it.  
 That tool became **EulaIQ**.
 
 I’m a full stack developer, and for the first time, I had something worth building.  
-I tried to balance both pharmacy and EulaIQ—but it wasn’t sustainable.
+I tried to balance both pharmacy and EulaIQ, but it wasn't sustainable.
 
 If EulaIQ was going to be real, it needed my full attention.
 
@@ -65,8 +65,8 @@ It turns any dense textbook into:
 No more passive reading.  
 Just learning that sticks.
 
-Looking back, it wasn’t about dropping out.  
-It was about choosing to build something that actually matters to me—and to others.
+Looking back, it wasn't about dropping out.
+It was about choosing to build something that actually matters to me, and to others.
 
 ---
 
@@ -76,6 +76,6 @@ If you're curious, EulaIQ is now invite-only:
 **Invite code:**  
 `eulaiq-special-access-001`
 
-And if you’re stuck choosing between the “safe” path and the real one...
+And if you're stuck choosing between the "safe" path and the real one...
 
-*Sometimes, the reckless move is the right one.*
+> *Sometimes, the reckless move is the right one.*

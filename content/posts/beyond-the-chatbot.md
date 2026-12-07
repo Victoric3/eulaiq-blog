@@ -4,7 +4,7 @@ date: 2026-04-21T09:16:00.000+01:00
 draft: false
 summary: Traditional AI is a great textbook, but a terrible teacher. Discover
   why the AI Lesson Teacher is the missing piece in the future of education.
-image: /images/uploads/innovation-561388_1280.jpg
+image: /images/uploads/chatbot-banner.jpg
 tags:
   - AI
   - Education
@@ -21,7 +21,7 @@ This is the "Glazed Eye" syndrome. It’s what happens when we try to learn comp
 
 ### The Problem: Traditional AI is just a better textbook
 
-Don't get us wrong—text-based AI is incredible for drafting essays or summarizing articles. But when it comes to *teaching*, it’s still stuck in the Gutenberg era.
+Don't get us wrong, text-based AI is incredible for drafting essays or summarizing articles. But when it comes to *teaching*, it’s still stuck in the Gutenberg era.
 
 Think about a real lesson teacher. They don’t just read a book to you. They draw on the board. They use their hands to show scale. Most importantly, when you look confused and point at a specific part of their drawing, they stop. They explain *that exact spot*.
 
@@ -46,7 +46,7 @@ We believe there is one final gap between AI tutors and human teachers: **Visual
 
 Real learning isn't linear. It’s messy. You should be able to interrupt. You should be able to point at an animation of a chemical reaction and ask, *"Wait, why did that atom move there?"*
 
-The **AI Lesson Teacher** isn’t just another chatbot. It’s a tutor that has access to a library of dynamic tools. When it explains a concept, it doesn't just describe it—it invokes animations that illustrate the point.
+The **AI Lesson Teacher** isn't just another chatbot. It's a tutor that has access to a library of dynamic tools. When it explains a concept, it doesn't just describe it, it invokes animations that illustrate the point.
 
 And the best part? You're in the driver's seat.
 
@@ -60,7 +60,7 @@ And the best part? You're in the driver's seat.
 
 *Learning shouldn't feel like a chore. It should feel like a conversation.*
 
-We aren't just making another study tool. We’re building the teacher we wish we had—one that never gets tired, knows every subject, and can show you exactly what you need to see to finally say, "Oh, I get it now!"
+We aren't just making another study tool. We're building the teacher we wish we had: one that never gets tired, knows every subject, and can show you exactly what you need to see to finally say, "Oh, I get it now!"
 
 ### Join the Revolution
 

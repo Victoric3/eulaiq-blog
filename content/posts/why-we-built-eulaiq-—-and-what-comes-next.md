@@ -1,16 +1,16 @@
 ---
-title: Why We Built EulaIQ — And What Comes Next
+title: "Why We Built EulaIQ: And What Comes Next"
 date: 2025-06-07T19:19:00.000Z
-image: /images/uploads/eulaiq.png
+image: /images/uploads/built-banner.jpg
 ---
-Studying shouldn’t suck.
-
-You shouldn’t dread opening a textbook.
+> Studying shouldn't suck.
+>
+> You shouldn't dread opening a textbook.
 
 **EulaIQ** turns your notes into something you actually *want* to come back to.
 
 Right now, millions of students open a textbook and either binge-read or zone out.  
-They cram, skim, scroll, and repeat—without retention or feedback.  
+They cram, skim, scroll, and repeat, without retention or feedback.  
 Education rewards this. Schools ignore it.  
 **We won’t.**
 
@@ -23,7 +23,7 @@ And now, we’re building a movement.
 
 ## 🎯 What EulaIQ Does Right
 
-Let’s start with the basics—what you can do *today* on EulaIQ:
+Let's start with the basics, what you can do *today* on EulaIQ:
 
 ✅ **Upload any study material:**  
 PDFs, DOCX files, PowerPoint slides, or handwritten notes.
@@ -53,7 +53,7 @@ Instead, we help users:
 - Reflect through personalized questions
 - Stay consistent by turning study into a habit
 
-We believe the right tools should make you want to come back—not just because of pressure, but because of *clarity.*
+We believe the right tools should make you want to come back, not just because of pressure, but because of *clarity.*
 
 ---
 
@@ -81,7 +81,7 @@ This is just **Phase 1** of a much bigger system.
 
 ## 🧑🏽‍🏫 Eula as Your Personal Tutor
 
-In the near future, every user will have a personal tutor inside the app—**Eula.**
+In the near future, every user will have a personal tutor inside the app: **Eula.**
 
 Eula won’t just read.
 
@@ -98,7 +98,7 @@ It will **act:**
 
 Once the tools are mature, we go beyond solo study.
 
-We will launch **Eula Arenas**—virtual and physical communities organized by interest, subject, or goal.
+We will launch **Eula Arenas**, virtual and physical communities organized by interest, subject, or goal.
 
 Inside each arena:
 
@@ -114,7 +114,7 @@ Inside each arena:
 This isn’t the final product.  
 This is *Day 1.*
 
-We’re actively building, listening, and iterating—with our users, not just for them.
+We're actively building, listening, and iterating, with our users, not just for them.
 
 👉🏽 [Try it now](https://eulaiq.com)
 

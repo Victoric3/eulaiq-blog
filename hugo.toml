@@ -1,6 +1,6 @@
 baseURL = "https://blog.eulaiq.com/"
 languageCode = "en-us"
-title = "EulaIQ Blog — Insights on AI, Animation & Education"
+title = "EulaIQ Blog: Insights on AI, Animation & Education"
 theme = "PaperMod"  
 buildFuture = true
 enableInlineShortcodes = true
