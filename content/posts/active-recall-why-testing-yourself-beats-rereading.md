@@ -50,7 +50,7 @@ A week later, the self-testers remembered roughly half again as much as the rere
 
 The testing group did worse in the moment. It felt harder, and they predicted they'd remember less. They remembered more. The discomfort was the learning.
 
-Researchers call it the testing effect, and it's one of the most replicated findings in learning science. Psychologists also talk about "desirable difficulty." The methods that feel worst in the moment are usually the ones building the strongest memory. That's not a motivational line. It's just how memory works.
+Researchers call it the testing effect, and it's one of the most replicated findings in learning science. Psychologists also talk about "desirable difficulty." The methods that feel worst in the moment are usually the ones building the strongest memory. That's just how memory works.
 
 ### What it looks like in practice
 
@@ -88,4 +88,4 @@ Whatever fell out of your mouth is the honest state of your knowledge. Everythin
 
 And if you want the questions made for you, [start a free class on EulaIQ](https://app.eulaiq.com) and let it quiz you on your own material.
 
-*Rereading convinces you that you know it. Retrieval makes it true.*
+Whatever fell out of your mouth a minute ago is what you actually know. The rest was recognition.

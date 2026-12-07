@@ -2101,6 +2101,48 @@ mark {
     line-height: 1.75;
 }
 
+/* --- Tables (comparison posts) --- */
+.post-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    display: block;
+    overflow-x: auto;
+}
+
+.post-content th {
+    text-align: left;
+    padding: 0.875rem 1rem;
+    background: var(--accent-muted);
+    color: var(--text);
+    font-weight: 700;
+    border-bottom: 2px solid var(--accent);
+    white-space: nowrap;
+}
+
+.post-content td {
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+}
+
+.post-content td:first-child {
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+    .post-content th,
+    .post-content td {
+        padding: 0.625rem 0.75rem;
+        font-size: 0.875rem;
+    }
+}
+
 .post-content blockquote {
     font-size: 1.0625rem;
 }
