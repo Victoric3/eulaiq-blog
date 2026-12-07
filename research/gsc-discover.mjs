@@ -11,8 +11,9 @@
 // Output: scored topic queue written to research/topic-queue.md
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
+const HERE = path.dirname(fileURLToPath(import.meta.url));
 
 // ---------------- scoring ----------------
 function scoreOpportunities(rows) {
@@ -160,6 +161,8 @@ if (args[0] === "--api") {
 }
 
 console.log(`Parsed ${rows.length} queries from ${source}`);
+rows.sort((a, b) => b.impressions - a.impressions);
+for (const r of rows) console.log(`  query: "${r.query}"  imp ${r.impressions}  clicks ${r.clicks}  pos ${r.position ? r.position.toFixed(1) : "-"}`);
 const opps = scoreOpportunities(rows);
 
 // Deduplicate similar queries (same core words)
@@ -176,9 +179,9 @@ const date = new Date().toISOString().slice(0, 10);
 let md = `# Topic queue (Search Console discovery)\n\nDiscovered ${date} from ${source}. ${uniq.length} opportunities found.\n\n`;
 md += `The loop: Search Console discovers the topic. Exa validates whether we can win it. Only then does it become a post.\n\n`;
 for (const o of uniq.slice(0, 30)) {
-  md += `## [${o.tier}] ${o.query}\n\n- Impressions: ${o.impressions}, Position: ${o.position.toFixed(1)}, Clicks: ${o.clicks}\n- Why: ${o.why}\n- Next step: run the Exa SERP check on this query, then draft if winnable\n\n`;
+  md += `## [${o.tier}] ${o.query}\n\n- Impressions: ${o.imp}, Position: ${o.pos.toFixed(1)}, Clicks: ${o.clicks}\n- Why: ${o.why}\n- Next step: run the Exa SERP check on this query, then draft if winnable\n\n`;
 }
 fs.writeFileSync(path.join(HERE, "topic-queue.md"), md);
 console.log(`Wrote research/topic-queue.md with ${Math.min(uniq.length, 30)} opportunities`);
-for (const o of uniq.slice(0, 15)) console.log(`  [${o.tier}] ${o.query} (imp ${o.impressions}, pos ${o.position.toFixed(1)})`);
+for (const o of uniq.slice(0, 15)) console.log(`  [${o.tier}] ${o.query} (imp ${o.imp}, pos ${o.pos.toFixed(1)})`);
 if (!uniq.length) console.log("  (no opportunities above threshold yet. For a new site this is normal. Keep publishing: every post grows the query surface this loop reads.)");

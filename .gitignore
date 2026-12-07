@@ -6,5 +6,8 @@
 /resources/_gen/
 .hugo_build.lock
 
+# Credentials (regenerate with build-sa-json.mjs from EulaIQ-server/config.env)
+research/gsc-service-account.json
+
 # OS
 .DS_Store
