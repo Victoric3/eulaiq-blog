@@ -32,6 +32,8 @@
 
 *Built from Google's people-first content self-assessment, Ten Speed's content rubric, 8bitcontent's 5-factor quality framework, Grow & Convert's SaaS signup strategy, BlogBowl's post anatomy, and Animalz's 360Learning edtech-SEO case study (all in `research/`).*
 
+**Discovery direction (Victor-corrected, 2026-12-07): topics are DISCOVERED from Search Console, never ideated first.** The loop lives in `research/gsc-discover.mjs`: Search Console queries → opportunity tiers (striking distance, hidden demand, CTR rework) → `research/topic-queue.md` → Exa validates winnability of the specific SERP → the gates below finish the job. The keyword-sweep method is for pillar-level landscape research and SERP validation only; it never starts the loop.
+
 Every post must pass **Gate 1** (before we pick it) and **Gate 2** (while writing it). **Gate 3** is the checklist after publishing.
 
 ### Gate 1 — Topic criteria (does this post deserve to exist?)
