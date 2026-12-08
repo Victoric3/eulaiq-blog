@@ -1,7 +1,7 @@
 ---
 title: "Cramming for an Exam: Does It Actually Work?"
-date: 2026-12-07T19:00:00.000+01:00
-draft: true
+date: 2026-12-08T19:00:00.000+01:00
+draft: false
 summary: Cramming for an exam gets you through tomorrow and costs you next month.
   When it works, when it fails, and the honest way to cram if you must.
 image: /images/uploads/cramming-banner.jpg
