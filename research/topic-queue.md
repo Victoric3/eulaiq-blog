@@ -1,6 +1,6 @@
 # Topic queue (Search Console discovery)
 
-Discovered 2026-12-07 from GSC API, property sc-domain:eulaiq.com. 1 opportunities found.
+Discovered 2026-12-08 from GSC API, property sc-domain:eulaiq.com. 1 opportunities found.
 
 The loop: Search Console discovers the topic. Exa validates whether we can win it. Only then does it become a post.
 
