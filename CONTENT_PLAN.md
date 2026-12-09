@@ -89,30 +89,31 @@ Every post must pass **Gate 1** (before we pick it) and **Gate 2** (while writin
 | # | Working title | Core idea | Status |
 |---|---------------|-----------|--------|
 | A1 | The Illusion of Learning: Why Watching Videos Isn't Studying | Fluency illusion, recognition ≠ recall | ✅ **LIVE Nov 30** (anchor) |
-| A2 | Why Can't I Remember What I Study? The Truth About the Forgetting Curve | Emotional long-tail query; forgetting curve; review loops | 🎯 **TODAY — Post 1** |
-| A3 | Active Recall: Why Testing Yourself Beats Rereading (Even When It Feels Wrong) | Retrieval practice; desirable difficulty. SERP proof: Goodnotes (a product blog) ranks | 🎯 **TODAY — Post 2** |
-| A4 | Spaced Repetition: Why Forgetting Is Part of Learning | Forgetting curve follow-up; 2357 method; spacing | Next batch |
-| A5 | Highlighters Are Lying to You | The two most popular methods are the two weakest | Next batch |
-| A6 | Why Cramming Works — Right Up Until It Doesn't | Massed vs. distributed practice | Next batch |
-| A7 | Why Sleep Is a Study Technique | Consolidation, all-nighter myth | Later |
-| A8 | The Feynman Technique, Upgraded | Learning by teaching; explain-it-back loops | Later |
+| A2 | Why Can't I Remember What I Study? The Truth About the Forgetting Curve | Emotional long-tail query; forgetting curve; review loops | ✅ **LIVE Dec 5** at /posts/why-cant-i-remember-what-i-study/ |
+| A3 | Active Recall: Why Testing Yourself Beats Rereading (Even When It Feels Wrong) | Retrieval practice; desirable difficulty. SERP proof: Goodnotes (a product blog) ranks | ✅ **LIVE Dec 7** at /posts/active-recall-why-testing-yourself-beats-rereading/ |
+| A4 | Spaced Repetition: Why Forgetting Is Part of Learning | Forgetting curve follow-up; 2357 method; spacing | ✅ **LIVE Dec 9** at /posts/spaced-repetition-the-schedule-that-beats-cramming/ |
+| A5 | Highlighters Are Lying to You | The two most popular methods are the two weakest | ✅ **LIVE Dec 9** at /posts/highlighting-while-studying-why-it-fails-you/ |
+| A6 | Why Cramming Works — Right Up Until It Doesn't | Massed vs. distributed practice | ✅ **LIVE Dec 8** at /posts/cramming-for-an-exam-does-it-actually-work/ |
+| A7 | Why Sleep Is a Study Technique | Consolidation, all-nighter myth | Parked: .edu wall in SERP, do not retry blind |
+| A8 | The Feynman Technique, Upgraded | Learning by teaching; explain-it-back loops | Parked (.edu wall); the explain-back method shipped as /posts/how-to-explain-a-concept/ |
 
 ### Series B — From Lecture to Lesson (creators & educators)
 
 | # | Working title | Core idea | Status |
 |---|---------------|-----------|--------|
-| B1 | The Animated Advantage: Why Your Brain Learns Better When Ideas Move | Thesis post — cite the animation meta-analyses (Berney & Bétrancourt 2016, Mayer's multimedia learning) | 🎯 **TODAY — Post 3** |
-| B2 | How to Turn Lecture Notes into an Animated Video (Without Learning to Animate) | Bottom-funnel how-to; beat the thin competitor landing pages currently ranking | 🎯 **TODAY — Post 4** |
-| B3 | What Educators Can Learn from YouTube's Best Explainers | What Kurzgesagt, 3Blue1Brown, TED-Ed do that textbooks don't | Next batch |
-| B4 | You Already Have the Content — Turning Old Slides & Recordings into New Lessons | Repurposing existing teaching material | Next batch |
+| B1 | The Animated Advantage: Why Your Brain Learns Better When Ideas Move | Thesis post — cite the animation meta-analyses (Berney & Bétrancourt 2016, Mayer's multimedia learning) | ✅ **LIVE Dec 7** at /posts/the-animated-advantage-why-your-brain-learns-better-when-ideas-move/ |
+| B2 | How to Turn Lecture Notes into an Animated Video (Without Learning to Animate) | Bottom-funnel how-to; beat the thin competitor landing pages currently ranking | ✅ **LIVE Dec 7** at /posts/how-to-turn-lecture-notes-into-an-animated-video-without-learning-to-animate/ |
+| B3 | What Educators Can Learn from YouTube's Best Explainers | What Kurzgesagt, 3Blue1Brown, TED-Ed do that textbooks don't | ✅ **LIVE Dec 8** as /posts/how-to-make-educational-videos-without-an-editor/ |
+| B4 | You Already Have the Content — Turning Old Slides & Recordings into New Lessons | Repurposing existing teaching material | ✅ **LIVE Dec 9** at /posts/turn-slides-into-video-without-a-slideshow-feel/ |
 
 ### Series C — Product & Bottom-Funnel (comparisons, tools)
 
 | # | Working title | Core idea | Status |
 |---|---------------|-----------|--------|
-| C1 | Best AI Study Tools for Students (2026) — Honest Comparison | High-traffic comparison keyword; listicle including EulaIQ honestly + competitor landscape; gets us cited by AI answer engines | 🎯 **TODAY — Post 5** |
-| C2 | AI Tutor vs YouTube: Learn It or Watch It | Comparison SERP exists (thin comparison-site pages — beatable) | Next batch |
-| C3 | How to Study with AI (Without Letting It Think for You) | Middle-funnel, addresses AI-cheating anxiety | Later |
+| C1 | Best AI Study Tools for Students (2026) — Honest Comparison | High-traffic comparison keyword; listicle including EulaIQ honestly + competitor landscape; gets us cited by AI answer engines | ✅ **LIVE Dec 7** at /posts/best-ai-study-tools-for-students-in-2026/ |
+| C2 | AI Tutor vs YouTube: Learn It or Watch It | Comparison SERP exists (thin comparison-site pages — beatable) | ✅ **LIVE Dec 8** at /posts/ai-tutor-vs-youtube-which-one-actually-teaches-you/ |
+| C3 | How to Study with AI (Without Letting It Think for You) | Middle-funnel, addresses AI-cheating anxiety | Parked: .edu wall in SERP |
+| C4 | Turn Notes into Audio / Make Notes into Flashcards (new bottom-funnel how-tos) | Capture "turn notes into audio" and "make notes into flashcards" searches | ✅ **LIVE Dec 8**: /posts/turn-notes-into-audio-study-on-the-move/ and /posts/make-notes-into-flashcards-the-smart-way/ |
 
 ### Series D — Build in Public (as we ship)
 
@@ -220,4 +221,4 @@ Every post must pass **Gate 1** (before we pick it) and **Gate 2** (while writin
 
 ---
 
-*Plan last updated: Dec 4, 2026. Five posts selected for today: **A2 — Forgetting Curve**, **A3 — Active Recall**, **B1 — The Animated Advantage**, **B2/C — Notes-to-Video How-To**, **C1 — Best AI Study Tools 2026**. All five passed Gate 1 of the framework with keyword evidence in `research/keyword-sweep.json`.*
+*Plan last updated: Dec 9, 2026. The A series (A1-A6) is fully live, the B series (B1-B4) is fully live, and the C series has C1, C2, and C4 live. Batch 3 added Highlighting, Spaced Repetition, Turn Slides into Video, How to Remember Drug Names, and How to Explain a Concept. The .edu-walled topics (sleep, Feynman, interleaving, study-with-AI) are parked until the domain is stronger. Next discovery run starts with `research/gsc-discover.mjs --api`.*
